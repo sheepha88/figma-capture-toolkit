@@ -1,0 +1,12 @@
+{
+  "name": "figma-capture-toolkit",
+  "version": "2.0.0",
+  "description": "Capture browser pages into Figma via Claude Code + Chrome extension",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "install-commands": "node install.js"
+  },
+  "keywords": ["figma", "capture", "claude-code", "mcp", "design"],
+  "license": "MIT"
+}

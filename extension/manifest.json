@@ -1,0 +1,26 @@
+{
+  "manifest_version": 3,
+  "name": "Figma Capture",
+  "version": "2.0.0",
+  "description": "Capture the current page and send it to Figma via capture.js",
+  "permissions": ["activeTab", "scripting", "tabs"],
+  "host_permissions": [
+    "http://localhost:9999/*",
+    "https://mcp.figma.com/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "Capture to Figma (Ctrl+Shift+F)"
+  },
+  "commands": {
+    "capture-page": {
+      "suggested_key": {
+        "default": "Ctrl+Shift+F",
+        "mac": "Command+Shift+F"
+      },
+      "description": "Capture current page to Figma"
+    }
+  }
+}
